@@ -1,0 +1,3 @@
+# Extra packages on top of the apache/airflow image (which already ships
+# pandas, boto3, psycopg2 and the amazon/postgres providers).
+pyarrow>=14

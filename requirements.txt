@@ -1,0 +1,8 @@
+# Local development / tests (outside Docker)
+pandas>=2.1
+pyarrow>=14
+boto3>=1.34
+requests>=2.31
+psycopg2-binary>=2.9
+pytest>=8
+moto[s3]>=5
